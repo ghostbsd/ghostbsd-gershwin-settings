@@ -1,0 +1,10 @@
+#!/bin/sh
+
+. /System/Library/Makefiles/GNUstep.sh
+
+# Start VirtualBox client when the guest additions are installed
+if [ -f "/usr/local/bin/VBoxClient-all" ] ; then
+  /usr/local/bin/VBoxClient-all &
+fi
+
+/System/Library/Scripts/Gershwin.sh
